@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tempo Series</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+
+h1>Series de 5 pulsaciones</h1>
+
+<div class="controls">
+    <select id="mode">
+        <option value="150">150"</option>
+        <option value="20">20"</option>
+        <option value="10">10"</option>
+    </select>
+
+    <div id="time" class="time">00:00</div>
+    <div id="interval" class="interval"></div>
+
+    <div class="progress-bg">
+        <div id="progress" class="progress-bar"></div>
+    </div>
+
+    <div class="buttons">
+        <button id="startPause">Iniciar</button>
+        <button id="reset">Reiniciar</button>
+    </div>
+
+    <div class="dots">
+        <div class="dot" id="d1"></div>
+        <div class="dot" id="d2"></div>
+        <div class="dot" id="d3"></div>
+        <div class="dot" id="d4"></div>
+        <div class="dot" id="d5"></div>
+    </div>
+</div>
+
+</body>
+</html>
